@@ -1,0 +1,1176 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D31A420E2E7C26AA00F165BA /* AWSCognitoIdentityProvider in Frameworks */ = {isa = PBXBuildFile; productRef = D31A420D2E7C26AA00F165BA /* AWSCognitoIdentityProvider */; };
+		D34F41322E7895320070F790 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = D34F41312E7895320070F790 /* Localizable.xcstrings */; };
+		D34F41452E78A5210070F790 /* JWTDecode in Frameworks */ = {isa = PBXBuildFile; productRef = D34F41442E78A5210070F790 /* JWTDecode */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildRule section */
+		D3D5B3702EE9F648008AD850 /* PBXBuildRule */ = {
+			isa = PBXBuildRule;
+			compilerSpec = com.apple.compilers.proxy.script;
+			fileType = pattern.proxy;
+			inputFiles = (
+			);
+			isEditable = 1;
+			outputFiles = (
+			);
+			script = "# Type a script or drag a script file from your workspace to insert its path.\n";
+		};
+		D3D5B3712EE9F655008AD850 /* PBXBuildRule */ = {
+			isa = PBXBuildRule;
+			compilerSpec = com.apple.compilers.proxy.script;
+			fileType = pattern.proxy;
+			inputFiles = (
+			);
+			isEditable = 1;
+			outputFiles = (
+			);
+			script = "# Type a script or drag a script file from your workspace to insert its path.\n";
+		};
+/* End PBXBuildRule section */
+
+/* Begin PBXContainerItemProxy section */
+		D3FE3EAE2E74AE0A00475D94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3FE3E982E74AE0400475D94 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D3FE3E9F2E74AE0400475D94;
+			remoteInfo = CognitoPhoneNumberAuth;
+		};
+		D3FE3EB82E74AE0A00475D94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3FE3E982E74AE0400475D94 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D3FE3E9F2E74AE0400475D94;
+			remoteInfo = CognitoPhoneNumberAuth;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D33378673006772A00E4F95C /* app-store-compliance.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "app-store-compliance.md"; sourceTree = "<group>"; };
+		D33378683006772A00E4F95C /* security-audit-report.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "security-audit-report.md"; sourceTree = "<group>"; };
+		D333786D300678EA00E4F95C /* product.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = product.md; sourceTree = "<group>"; };
+		D333786E300678EA00E4F95C /* structure.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = structure.md; sourceTree = "<group>"; };
+		D333786F300678EA00E4F95C /* tech.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = tech.md; sourceTree = "<group>"; };
+		D34F41312E7895320070F790 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		D36C5FEB3008343300324800 /* accessibility-audit-report.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "accessibility-audit-report.md"; sourceTree = "<group>"; };
+		D3FCDCCA2E7D85F900D6A3BC /* CognitoPhoneNumberAuth.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = CognitoPhoneNumberAuth.xctestplan; sourceTree = "<group>"; };
+		D3FE3EA02E74AE0400475D94 /* OGW.dev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OGW.dev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D3FE3EAD2E74AE0A00475D94 /* CognitoPhoneNumberAuthTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CognitoPhoneNumberAuthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D3FE3EB72E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CognitoPhoneNumberAuthUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D398AEC42E7B2E7300ACAFED /* Exceptions for "CognitoPhoneNumberAuth" folder in "CognitoPhoneNumberAuth" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AmplifyConfig/amplify_outputs.json,
+				Info.plist,
+			);
+			target = D3FE3E9F2E74AE0400475D94 /* CognitoPhoneNumberAuth */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D3D5B3522EE9BBAA008AD850 /* Config */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
+		D3FE3EA22E74AE0400475D94 /* CognitoPhoneNumberAuth */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D398AEC42E7B2E7300ACAFED /* Exceptions for "CognitoPhoneNumberAuth" folder in "CognitoPhoneNumberAuth" target */,
+			);
+			path = CognitoPhoneNumberAuth;
+			sourceTree = "<group>";
+		};
+		D3FE3EB02E74AE0A00475D94 /* CognitoPhoneNumberAuthTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CognitoPhoneNumberAuthTests;
+			sourceTree = "<group>";
+		};
+		D3FE3EBA2E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CognitoPhoneNumberAuthUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D3FE3E9D2E74AE0400475D94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34F41452E78A5210070F790 /* JWTDecode in Frameworks */,
+				D31A420E2E7C26AA00F165BA /* AWSCognitoIdentityProvider in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3FE3EAA2E74AE0A00475D94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3FE3EB42E74AE0A00475D94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D33378693006772A00E4F95C /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				D36C5FEB3008343300324800 /* accessibility-audit-report.md */,
+				D33378673006772A00E4F95C /* app-store-compliance.md */,
+				D33378683006772A00E4F95C /* security-audit-report.md */,
+			);
+			path = docs;
+			sourceTree = "<group>";
+		};
+		D333786C300678EA00E4F95C /* agents */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = agents;
+			sourceTree = "<group>";
+		};
+		D3337870300678EA00E4F95C /* steering */ = {
+			isa = PBXGroup;
+			children = (
+				D333786D300678EA00E4F95C /* product.md */,
+				D333786E300678EA00E4F95C /* structure.md */,
+				D333786F300678EA00E4F95C /* tech.md */,
+			);
+			path = steering;
+			sourceTree = "<group>";
+		};
+		D3337871300678EA00E4F95C /* .kiro */ = {
+			isa = PBXGroup;
+			children = (
+				D333786C300678EA00E4F95C /* agents */,
+				D3337870300678EA00E4F95C /* steering */,
+			);
+			path = .kiro;
+			sourceTree = "<group>";
+		};
+		D3FE3E972E74AE0400475D94 = {
+			isa = PBXGroup;
+			children = (
+				D3337871300678EA00E4F95C /* .kiro */,
+				D33378693006772A00E4F95C /* docs */,
+				D3FCDCCA2E7D85F900D6A3BC /* CognitoPhoneNumberAuth.xctestplan */,
+				D34F41312E7895320070F790 /* Localizable.xcstrings */,
+				D3FE3EA22E74AE0400475D94 /* CognitoPhoneNumberAuth */,
+				D3FE3EB02E74AE0A00475D94 /* CognitoPhoneNumberAuthTests */,
+				D3FE3EBA2E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests */,
+				D3FE3EA12E74AE0400475D94 /* Products */,
+				D3D5B3522EE9BBAA008AD850 /* Config */,
+			);
+			sourceTree = "<group>";
+		};
+		D3FE3EA12E74AE0400475D94 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D3FE3EA02E74AE0400475D94 /* OGW.dev.app */,
+				D3FE3EAD2E74AE0A00475D94 /* CognitoPhoneNumberAuthTests.xctest */,
+				D3FE3EB72E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D3FE3E9F2E74AE0400475D94 /* CognitoPhoneNumberAuth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3FE3EC12E74AE0A00475D94 /* Build configuration list for PBXNativeTarget "CognitoPhoneNumberAuth" */;
+			buildPhases = (
+				D3FE3E9C2E74AE0400475D94 /* Sources */,
+				D3FE3E9D2E74AE0400475D94 /* Frameworks */,
+				D3FE3E9E2E74AE0400475D94 /* Resources */,
+				D3D05C962EE9B68F0068D9A4 /* ShellScript */,
+			);
+			buildRules = (
+				D3D5B3712EE9F655008AD850 /* PBXBuildRule */,
+				D3D5B3702EE9F648008AD850 /* PBXBuildRule */,
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D3D5B3522EE9BBAA008AD850 /* Config */,
+				D3FE3EA22E74AE0400475D94 /* CognitoPhoneNumberAuth */,
+			);
+			name = CognitoPhoneNumberAuth;
+			packageProductDependencies = (
+				D34F41442E78A5210070F790 /* JWTDecode */,
+				D31A420D2E7C26AA00F165BA /* AWSCognitoIdentityProvider */,
+			);
+			productName = CognitoPhoneNumberAuth;
+			productReference = D3FE3EA02E74AE0400475D94 /* OGW.dev.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D3FE3EAC2E74AE0A00475D94 /* CognitoPhoneNumberAuthTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3FE3EC42E74AE0A00475D94 /* Build configuration list for PBXNativeTarget "CognitoPhoneNumberAuthTests" */;
+			buildPhases = (
+				D3FE3EA92E74AE0A00475D94 /* Sources */,
+				D3FE3EAA2E74AE0A00475D94 /* Frameworks */,
+				D3FE3EAB2E74AE0A00475D94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D3FE3EAF2E74AE0A00475D94 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D3FE3EB02E74AE0A00475D94 /* CognitoPhoneNumberAuthTests */,
+			);
+			name = CognitoPhoneNumberAuthTests;
+			packageProductDependencies = (
+			);
+			productName = CognitoPhoneNumberAuthTests;
+			productReference = D3FE3EAD2E74AE0A00475D94 /* CognitoPhoneNumberAuthTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D3FE3EB62E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3FE3EC72E74AE0A00475D94 /* Build configuration list for PBXNativeTarget "CognitoPhoneNumberAuthUITests" */;
+			buildPhases = (
+				D3FE3EB32E74AE0A00475D94 /* Sources */,
+				D3FE3EB42E74AE0A00475D94 /* Frameworks */,
+				D3FE3EB52E74AE0A00475D94 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D3FE3EB92E74AE0A00475D94 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D3FE3EBA2E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests */,
+			);
+			name = CognitoPhoneNumberAuthUITests;
+			packageProductDependencies = (
+			);
+			productName = CognitoPhoneNumberAuthUITests;
+			productReference = D3FE3EB72E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3FE3E982E74AE0400475D94 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					D3FE3E9F2E74AE0400475D94 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					D3FE3EAC2E74AE0A00475D94 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D3FE3E9F2E74AE0400475D94;
+					};
+					D3FE3EB62E74AE0A00475D94 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D3FE3E9F2E74AE0400475D94;
+					};
+				};
+			};
+			buildConfigurationList = D3FE3E9B2E74AE0400475D94 /* Build configuration list for PBXProject "CognitoPhoneNumberAuth" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"pt-BR",
+				es,
+			);
+			mainGroup = D3FE3E972E74AE0400475D94;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D34F41432E78A2D20070F790 /* XCRemoteSwiftPackageReference "JWTDecode" */,
+				D31A420C2E7C26AA00F165BA /* XCRemoteSwiftPackageReference "aws-sdk-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D3FE3EA12E74AE0400475D94 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D3FE3E9F2E74AE0400475D94 /* CognitoPhoneNumberAuth */,
+				D3FE3EAC2E74AE0A00475D94 /* CognitoPhoneNumberAuthTests */,
+				D3FE3EB62E74AE0A00475D94 /* CognitoPhoneNumberAuthUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D3FE3E9E2E74AE0400475D94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34F41322E7895320070F790 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3FE3EAB2E74AE0A00475D94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3FE3EB52E74AE0A00475D94 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D3D05C962EE9B68F0068D9A4 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "
+";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D3FE3E9C2E74AE0400475D94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3FE3EA92E74AE0A00475D94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3FE3EB32E74AE0A00475D94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D3FE3EAF2E74AE0A00475D94 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D3FE3E9F2E74AE0400475D94 /* CognitoPhoneNumberAuth */;
+			targetProxy = D3FE3EAE2E74AE0A00475D94 /* PBXContainerItemProxy */;
+		};
+		D3FE3EB92E74AE0A00475D94 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D3FE3E9F2E74AE0400475D94 /* CognitoPhoneNumberAuth */;
+			targetProxy = D3FE3EB82E74AE0A00475D94 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D3D5B3642EE9E697008AD850 /* Debug-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				OGW_BUNDLE_ID_SUFFIX = ".$(OGW_ENV:lower)";
+				OGW_ENV = QA;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "ENV_$(OGW_ENV)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = "Debug-QA";
+		};
+		D3D5B3652EE9E697008AD850 /* Debug-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CognitoPhoneNumberAuth/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Open Gateway xGMobile";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				PRODUCT_NAME = OGW.qa;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-QA";
+		};
+		D3D5B3662EE9E697008AD850 /* Debug-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CognitoPhoneNumberAuth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CognitoPhoneNumberAuth";
+			};
+			name = "Debug-QA";
+		};
+		D3D5B3672EE9E697008AD850 /* Debug-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CognitoPhoneNumberAuth;
+			};
+			name = "Debug-QA";
+		};
+		D3D5B3682EE9E6A3008AD850 /* Release-STAGING */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				OGW_BUNDLE_ID_SUFFIX = ".$(OGW_ENV:lower)";
+				OGW_ENV = STAGING;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "ENV_$(OGW_ENV)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = "Release-STAGING";
+		};
+		D3D5B3692EE9E6A3008AD850 /* Release-STAGING */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CognitoPhoneNumberAuth/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Open Gateway xGMobile";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				PRODUCT_NAME = OGW.staging;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-STAGING";
+		};
+		D3D5B36A2EE9E6A3008AD850 /* Release-STAGING */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CognitoPhoneNumberAuth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CognitoPhoneNumberAuth";
+			};
+			name = "Release-STAGING";
+		};
+		D3D5B36B2EE9E6A3008AD850 /* Release-STAGING */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CognitoPhoneNumberAuth;
+			};
+			name = "Release-STAGING";
+		};
+		D3E167AD300F978600B18B53 /* Release-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OGW_BUNDLE_ID_SUFFIX = ".$(OGW_ENV:lower)";
+				OGW_ENV = QA;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "ENV_$(OGW_ENV)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = "Release-QA";
+		};
+		D3E167AE300F978600B18B53 /* Release-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CognitoPhoneNumberAuth/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Open Gateway xGMobile";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				PRODUCT_NAME = "Open Gateway QA";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-QA";
+		};
+		D3E167AF300F978600B18B53 /* Release-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CognitoPhoneNumberAuth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CognitoPhoneNumberAuth";
+			};
+			name = "Release-QA";
+		};
+		D3E167B0300F978600B18B53 /* Release-QA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CognitoPhoneNumberAuth;
+			};
+			name = "Release-QA";
+		};
+		D3FE3EBF2E74AE0A00475D94 /* Debug-DEV */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				OGW_BUNDLE_ID_SUFFIX = ".$(OGW_ENV:lower)";
+				OGW_ENV = DEV;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "ENV_$(OGW_ENV)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = "Debug-DEV";
+		};
+		D3FE3EC02E74AE0A00475D94 /* Release-PROD */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OGW_BUNDLE_ID_SUFFIX = "";
+				OGW_ENV = PROD;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "ENV_$(OGW_ENV)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = "Release-PROD";
+		};
+		D3FE3EC22E74AE0A00475D94 /* Debug-DEV */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CognitoPhoneNumberAuth/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Open Gateway xGMobile";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				PRODUCT_NAME = OGW.dev;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-DEV";
+		};
+		D3FE3EC32E74AE0A00475D94 /* Release-PROD */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CognitoPhoneNumberAuth/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Open Gateway xGMobile";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "br.inatel.CognitoPhoneNumberAuth$(OGW_BUNDLE_ID_SUFFIX)";
+				PRODUCT_NAME = "Open Gateway";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-PROD";
+		};
+		D3FE3EC52E74AE0A00475D94 /* Debug-DEV */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CognitoPhoneNumberAuth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CognitoPhoneNumberAuth";
+			};
+			name = "Debug-DEV";
+		};
+		D3FE3EC62E74AE0A00475D94 /* Release-PROD */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CognitoPhoneNumberAuth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CognitoPhoneNumberAuth";
+			};
+			name = "Release-PROD";
+		};
+		D3FE3EC82E74AE0A00475D94 /* Debug-DEV */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CognitoPhoneNumberAuth;
+			};
+			name = "Debug-DEV";
+		};
+		D3FE3EC92E74AE0A00475D94 /* Release-PROD */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HR9NNBZRDK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = br.inatel.CognitoPhoneNumberAuthUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CognitoPhoneNumberAuth;
+			};
+			name = "Release-PROD";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D3FE3E9B2E74AE0400475D94 /* Build configuration list for PBXProject "CognitoPhoneNumberAuth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3FE3EBF2E74AE0A00475D94 /* Debug-DEV */,
+				D3D5B3682EE9E6A3008AD850 /* Release-STAGING */,
+				D3E167AD300F978600B18B53 /* Release-QA */,
+				D3D5B3642EE9E697008AD850 /* Debug-QA */,
+				D3FE3EC02E74AE0A00475D94 /* Release-PROD */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release-PROD";
+		};
+		D3FE3EC12E74AE0A00475D94 /* Build configuration list for PBXNativeTarget "CognitoPhoneNumberAuth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3FE3EC22E74AE0A00475D94 /* Debug-DEV */,
+				D3D5B3692EE9E6A3008AD850 /* Release-STAGING */,
+				D3E167AE300F978600B18B53 /* Release-QA */,
+				D3D5B3652EE9E697008AD850 /* Debug-QA */,
+				D3FE3EC32E74AE0A00475D94 /* Release-PROD */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release-PROD";
+		};
+		D3FE3EC42E74AE0A00475D94 /* Build configuration list for PBXNativeTarget "CognitoPhoneNumberAuthTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3FE3EC52E74AE0A00475D94 /* Debug-DEV */,
+				D3D5B36A2EE9E6A3008AD850 /* Release-STAGING */,
+				D3E167AF300F978600B18B53 /* Release-QA */,
+				D3D5B3662EE9E697008AD850 /* Debug-QA */,
+				D3FE3EC62E74AE0A00475D94 /* Release-PROD */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release-PROD";
+		};
+		D3FE3EC72E74AE0A00475D94 /* Build configuration list for PBXNativeTarget "CognitoPhoneNumberAuthUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3FE3EC82E74AE0A00475D94 /* Debug-DEV */,
+				D3D5B36B2EE9E6A3008AD850 /* Release-STAGING */,
+				D3E167B0300F978600B18B53 /* Release-QA */,
+				D3D5B3672EE9E697008AD850 /* Debug-QA */,
+				D3FE3EC92E74AE0A00475D94 /* Release-PROD */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release-PROD";
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D31A420C2E7C26AA00F165BA /* XCRemoteSwiftPackageReference "aws-sdk-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/awslabs/aws-sdk-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.5.44;
+			};
+		};
+		D34F41432E78A2D20070F790 /* XCRemoteSwiftPackageReference "JWTDecode" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/auth0/JWTDecode.swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D31A420D2E7C26AA00F165BA /* AWSCognitoIdentityProvider */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D31A420C2E7C26AA00F165BA /* XCRemoteSwiftPackageReference "aws-sdk-swift" */;
+			productName = AWSCognitoIdentityProvider;
+		};
+		D34F41442E78A5210070F790 /* JWTDecode */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D34F41432E78A2D20070F790 /* XCRemoteSwiftPackageReference "JWTDecode" */;
+			productName = JWTDecode;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D3FE3E982E74AE0400475D94 /* Project object */;
+}

@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "E6382EB7-F140-4C92-9680-3A4F6572FA36",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:CognitoPhoneNumberAuth.xcodeproj",
+      "identifier" : "D3FE3E9F2E74AE0400475D94",
+      "name" : "CognitoPhoneNumberAuth"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:CognitoPhoneNumberAuth.xcodeproj",
+        "identifier" : "D3FE3EAC2E74AE0A00475D94",
+        "name" : "CognitoPhoneNumberAuthTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:CognitoPhoneNumberAuth.xcodeproj",
+        "identifier" : "D3FE3EB62E74AE0A00475D94",
+        "name" : "CognitoPhoneNumberAuthUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

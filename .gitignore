@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Environment configuration (secrets and environment identifiers)
+Config/config-*.json
+CognitoPhoneNumberAuth/AmplifyConfig/amplify_outputs.json
+
+# Signing material
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# IDE / tools
+.kiro/
+.idea/
+.vscode/
