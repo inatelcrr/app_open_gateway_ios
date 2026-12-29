@@ -1,10 +1,18 @@
-# Open Gateway xGMobile (OGW iOS)
+# Aplicativo de exemplo de utilização do Open Gateway para iOS
 
 🇺🇸 [Read in English](README.en.md)
 
-Aplicativo iOS de demonstração que mostra como usar as APIs de rede do **Open Gateway** (CAMARA) a partir de um cliente móvel. Ele autentica o usuário pelo número de telefone, valida sua identidade com os registros da operadora, protege um fluxo simulado de carona compartilhada e lista todas as operações do Open Gateway disparadas pelo app.
+Aplicativo para iOS de exemplo, que mostra como usar as APIs **Open Gateway** (CAMARA) a partir de um cliente móvel. Ele autentica o usuário pelo número de telefone, valida sua identidade com os registros da operadora, protege um fluxo simulado de carona compartilhada e lista todas as operações do Open Gateway disparadas pelo app.
 
-Bundle ID: `br.inatel.CognitoPhoneNumberAuth` · Desenvolvido pelo xGMobile - Centro de Competência EMBRAPII Inatel em Redes 5G e 6G.
+· Desenvolvido pelo xGMobile - Centro de Competência EMBRAPII Inatel em Redes 5G e 6G.
+
+📖 Deseja conhecer mais sobre Open Gateway? Conheça nossos **cursos de capacitação online**:
+- [Capacitação em Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
+- [Capacitação em Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
+
+· Tags: Open Gateway, iOS, Swift, SwiftUI, Observable, SwiftData, Keychain, URLSession, AWS Cognito
+
+· **Observação**: para que essa aplicação funcione, é necessário hospedar 
 
 ## Funcionalidades
 
@@ -16,7 +24,7 @@ Bundle ID: `br.inatel.CognitoPhoneNumberAuth` · Desenvolvido pelo xGMobile - Ce
 - **Documentação embutida.** WebView apontando para a documentação do Open Gateway.
 - **Verificações de integridade do dispositivo.** Detecção de jailbreak e verificação de bloqueio de tela.
 - **Tratamento de rate limit.** Uma resposta `429` é tratada pelo `RateLimitManager`, que avisa o usuário.
-- **Idiomas.** Inglês, português do Brasil (`pt-BR`) e espanhol (`es`), todos no `Localizable.xcstrings`.
+- **Idiomas.** Inglês, Português do Brasil (`pt-BR`) e Espanhol (`es`), todos no `Localizable.xcstrings`.
 
 ## Requisições apenas por rede celular
 
