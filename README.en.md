@@ -1,6 +1,6 @@
 # Open Gateway xGMobile (OGW iOS)
 
-🇧🇷 [Leia em português](README.pt-BR.md)
+🇧🇷 [Leia em português](README.md)
 
 iOS demo app that shows how to use the **Open Gateway** (CAMARA) network APIs from a mobile client. It signs users in with their phone number, validates their identity against mobile operator records, protects a simulated ride-sharing flow, and lists every Open Gateway operation the app triggered.
 
