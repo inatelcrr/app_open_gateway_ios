@@ -1,10 +1,16 @@
-# Open Gateway xGMobile (OGW iOS)
+# Sample application demonstrating the use of Open Gateway for iOS
 
 🇧🇷 [Leia em português](README.md)
 
-iOS demo app that shows how to use the **Open Gateway** (CAMARA) network APIs from a mobile client. It signs users in with their phone number, validates their identity against mobile operator records, protects a simulated ride-sharing flow, and lists every Open Gateway operation the app triggered.
+Sample iOS app showing how to use the **Open Gateway** (CAMARA) APIs from a mobile client. It authenticates the user by phone number, validates their identity with operator records, secures a simulated ride-sharing flow, and lists all Open Gateway operations triggered by the app.
 
-Bundle ID: `br.inatel.CognitoPhoneNumberAuth` · Developed by xGMobile - EMBRAPII Inatel Competence Center in 5G and 6G Networks.
+· Developed by xGMobile - EMBRAPII Inatel Competence Center in 5G and 6G Networks.
+
+📖 Do you want to know more about Open Gateway? Discover our **online training courses**:
+- [Training in Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
+- [Training in Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
+
+· Tags: Open Gateway, iOS, Swift, SwiftUI, Observable, SwiftData, Keychain, URLSession, AWS Cognito
 
 ## Features
 
