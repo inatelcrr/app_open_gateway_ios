@@ -2,7 +2,7 @@
 
 🇺🇸 [Read in English](README.en.md)
 
-Aplicativo para iOS de exemplo, que mostra como usar as APIs **Open Gateway** (CAMARA) a partir de um cliente móvel. Ele autentica o usuário pelo número de telefone, valida sua identidade com os registros da operadora, protege um fluxo simulado de carona compartilhada e lista todas as operações do Open Gateway disparadas pelo app.
+Aplicativo para iOS de exemplo, que mostra como usar as APIs **Open Gateway** (CAMARA) a partir de um cliente móvel. Ele autentica o usuário pelo número de telefone, valida sua identidade com os registros da operadora, protege um fluxo simulado de carona compartilhada e lista todas as operações do Open Gateway disparadas pelo app. Para que ele funcione, é necessário o projeto de [backend](https://github.com/inatelcrr/app_open_gateway_backend), que deve ser hospedado na AWS.
 
 · Desenvolvido pelo xGMobile - Centro de Competência EMBRAPII Inatel em Redes 5G e 6G.
 
@@ -10,9 +10,10 @@ Aplicativo para iOS de exemplo, que mostra como usar as APIs **Open Gateway** (C
 - [Capacitação em Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
 - [Capacitação em Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
 
-· Tags: Open Gateway, iOS, Swift, SwiftUI, Observable, SwiftData, Keychain, URLSession, AWS Cognito
+Conheça também o projeto para Android, que se encontra no seguinte repositório:
+- [Aplicativo Android](https://github.com/inatelcrr/app_open_gateway_android-)
 
-· **Observação**: para que essa aplicação funcione, é necessário hospedar 
+· Tags: Open Gateway, iOS, Swift, SwiftUI, Observable, SwiftData, Keychain, URLSession, AWS Cognito
 
 ## Funcionalidades
 
